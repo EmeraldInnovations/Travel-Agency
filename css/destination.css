@@ -1,0 +1,424 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+}
+.destination-hero-container {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 10%;
+  flex-wrap: wrap;
+
+}
+.destination-hero-container img{
+    width: 40%;
+}
+
+.destination-hero-content{
+    width: 100%;
+    max-width: 400px;
+    color: gray;
+}
+.destination-hero-content h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.destination-hero-content span{
+    color: #035193;
+}
+
+.destination-hero-content p{
+    text-transform: capitalize;
+}
+
+/* Destination hero details styling */
+
+.destination-hero-details{
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 40px;
+    background-color: #ccc;
+    box-shadow: 0px 10px 14px rgba(0,0,0,0.15);
+    width: 50%;
+    gap: 8%;
+    margin-left: 10%;
+    margin-top: -10%;
+    border-radius: 10px;
+    margin-bottom: 10%;
+}
+
+.dest-location, .dest-date, .dest-guest  h3{
+    color: #252525;
+}
+
+ .dest-location a{
+    text-decoration: none;
+    color: gray;
+    font-size: 0.8rem;
+}
+.dest-location i{
+    color: gray;
+    font-size: 0.8rem;
+}
+
+ .dest-guest a{
+    text-decoration: none;
+    color: gray;
+    font-size: 0.8rem;
+}
+.dest-guest i{
+    color: gray;
+    font-size: 0.8rem;
+}
+.destination-hero-details input{
+color: gray;
+padding: 1px 5px;
+border: none;
+background-color: transparent;
+
+}
+
+.destination-hero-details button{
+    padding: 10px 40px;
+    background-color: #035193;
+    border: none;
+    color: #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+.dest-hero-btn i{
+    margin-right: 2px;
+}
+
+/* Top Destination secion styling */
+
+.top-destination-header{
+    text-align: center;
+    color: #252525;
+    margin-bottom: 30px;
+}
+.top-destination-header h2{
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+}
+.top-destination-header p{
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
+
+.top-destination-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+.dest-image img{
+    width: 250px;
+    border-radius: 10px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.dest-image img:hover{
+    transform: translateY(-10px);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* Top Destination Card styling */
+.destination-top-card{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3%;
+    margin-right:9%; 
+    margin-bottom: 10%;
+}
+
+
+.des-card-content{
+    background-color: #f0eeee;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: -5%;
+
+}
+
+.des-card-content h3{
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.des-card-content p{
+    width: 200px;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    color: #727478;
+}
+
+.des-card-content a{
+    text-decoration: none;
+    background-color: #f0eeee;
+    padding: 4px 10px;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.15);
+    color: #035193;
+    border-radius: 10px;
+}
+
+/* Experience section sytling */
+.experience-withus-container{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+    flex-wrap: wrap;
+    margin-bottom: 10%;
+}
+.experi-image img{
+    width: 450px;
+}
+
+.experience-content h2{
+    width: 100%;
+    max-width: 500px;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #727478;
+}
+.experience-content span{
+    color: #035193;
+    text-decoration: underline;
+}
+.experience-content p{
+    width: 100%;
+    max-width: 500px;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+.experience-small-sect{
+    display: flex;
+    gap: 10%;
+}
+
+.experience-small-sect img{
+    width: 200px;
+    border-radius: 30px;
+    margin-bottom: 30px;
+}
+
+.experience-listing{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 5%;
+    font-weight: bold;
+}
+
+/* Nature Experience Styling  */
+
+.touch-nature-header{
+    text-align: center;
+    color: #727478;
+    margin-bottom: 30px;
+}
+
+.touch-nature-header h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.touch-nature-header p{
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+}
+
+.nature-card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 10%;
+}
+
+.nature-card img{
+    width: 250px;
+    border-bottom-left-radius: 2%;
+    border-bottom-right-radius: 2%;
+    border-top-left-radius: 50%;
+    border-top-right-radius:50%;
+}
+
+
+
+/* RESPONSIVE DESIGN*/
+
+/* Make images responsive */
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* Large tablets */
+@media (max-width: 1024px){
+
+    .destination-hero-container{
+        gap: 5%;
+        padding: 0 20px;
+    }
+
+    .destination-hero-content{
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .destination-hero-details{
+        width: 80%;
+        margin: -8% auto 10%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .experience-content h2,
+    .experience-content p,
+    .touch-nature-header p{
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 768px){
+
+    .destination-hero-container{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .destination-hero-container img{
+        width: 80%;
+    }
+
+    .destination-hero-content{
+        width: 100%;
+    }
+
+    .destination-hero-details{
+        width: 90%;
+        margin: 30px auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .destination-top-card{
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 0;
+        gap: 20px;
+    }
+
+    .experience-withus-container{
+        flex-direction: column;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .experi-image img{
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .experience-content h2,
+    .experience-content p{
+        width: 100%;
+    }
+
+    .experience-small-sect{
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .top-destination-header p,
+    .touch-nature-header p{
+        width: 90%;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 480px){
+
+    .destination-hero-content h2,
+    .experience-content h2,
+    .touch-nature-header h2,
+    .top-destination-header h2{
+        font-size: 1.8rem;
+    }
+
+    .destination-hero-container img{
+        width: 100%;
+    }
+
+    .destination-hero-details{
+        flex-direction: column;
+        text-align: center;
+        width: 95%;
+        padding: 20px;
+    }
+
+    .destination-hero-details button{
+        width: 100%;
+    }
+
+    .dest-image img,
+    .nature-card img{
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .des-card-content{
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+    }
+
+    .des-card-content p{
+        width: 100%;
+    }
+
+    .experience-small-sect img{
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .experience-listing{
+        text-align: left;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
